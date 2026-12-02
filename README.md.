@@ -39,3 +39,8 @@ Datheon internship project. (GitHub does not allow `&` in repository names, so i
 pip install -r requirements.txt
 python task1_data_ingestion.py
 ```
+## Task 2: Momentum and Bollinger Band Rules
+- Momentum: buy stocks with a positive 12-month return (skipping the last month).
+- Mean reversion: buy when price drops below the lower Bollinger Band (20-day average minus 2 standard deviations) and exit when it returns to the average.
+- No lookahead bias: all signals are shifted by one day, so trades use only past information.
+- Code: task2_strategies.py
